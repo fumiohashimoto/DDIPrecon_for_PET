@@ -6,7 +6,7 @@ This repository provides code for diffusion-based PET image
 reconstruction using the Deep Diffusion Image Prior (DDIP) framework.
 
 Paper: F. Hashimoto and K. Gong, PET Image Reconstruction Using Deep
-Diffusion Image Prior, IEEE Transactions on Medical Imaging, 2026.
+Diffusion Image Prior, IEEE Transactions on Medical Imaging, vol. 45, no. 6, pp. 2628-2638, 2026.
 https://ieeexplore.ieee.org/document/11369249
 
 ## Overview
@@ -55,6 +55,9 @@ If you use this code in academic work, please cite:
   journal  = {IEEE Transactions on Medical Imaging},
   title    = {PET Image Reconstruction Using Deep Diffusion Image Prior},
   year     = {2026},
+  volume   = {45},
+  number   = {6},
+  pages    = {2628-2638},
   doi      = {10.1109/TMI.2026.3659792}
 }
 ```
