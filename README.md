@@ -24,9 +24,9 @@ conda activate ddiprecon
 
 ## Quick Start
 
-1.  Download the pre-trained model from [this link](https://www.dropbox.com/scl/fi/4xyqttufeffg9mxc1fwfi/model1100000.pt?rlkey=v4gq7zsemgutln3anhl5ycwji&st=dysb2xr6&dl=0) and place it in the `./checkpoints/` directory.
+1.  Download the pre-trained model from [this link](https://drive.google.com/drive/folders/1PUo_WDsDMMxfKDpY2TU4Zb6MHMol9TDb?usp=sharing) and place it in the `./checkpoints/` directory.
 
-2.  Download the test data from [this link](https://www.dropbox.com/scl/fo/chwflsweh8pr4mjb6ck0c/AMW4qZnpRCOHzPIXg11EOOo?rlkey=eobjxfen9fj9ec596cqru8htw&st=e6pmc4c4&dl=0) and place it in the `./data/` directory.
+2.  Download the test data from [this link](https://drive.google.com/drive/folders/1bIjoiy_IhOm2ZB3bw7pKpJYRo9xt4wk8?usp=sharing) and place it in the `./data/` directory.
 
 3.  Run:
 
